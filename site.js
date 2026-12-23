@@ -1,7 +1,141 @@
+// Personal film module is shared by the offline and hosted builds.
+const filmCaptions={wall1:'《长城魂》第一集海报',wall2:'《长城魂》第二集海报',wall3:'《长城魂》第三集海报'};
+const filmPlaylist={"hd":{"init":"AAAAGGZ0eXBpc282AAACAGlzbzZtcDQxAAAFAG1vb3YAAABsbXZoZAAAAAAAAAAAAAAAAAAAA+gAAAAAAAEAAAEAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAIkdHJhawAAAFx0a2hkAAAAAwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAeAAAAEOAAAAAABwG1kaWEAAAAgbWRoZAAAAAAAAAAAAAAAAAAAMAAAAAAAVcQAAAAAAC1oZGxyAAAAAAAAAAB2aWRlAAAAAAAAAAAAAAAAVmlkZW9IYW5kbGVyAAAAAWttaW5mAAAAFHZtaGQAAAABAAAAAAAAAAAAAAAkZGluZgAAABxkcmVmAAAAAAAAAAEAAAAMdXJsIAAAAAEAAAErc3RibAAAAN9zdHNkAAAAAAAAAAEAAADPYXZjMQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAeABDgASAAAAEgAAAAAAAAAARhMYXZjNjEuMTkuMTAwIGgyNjRfbnZlbmMAAAAAAAAAABj//wAAAEJhdmNDAWQAKf/hACdnZAAprCylAeAIn5cBagICAoAAAfQAAF3AcAAACQ9QAAGMupd5cFABAARo648s/fj4AAAAABNjb2xybmNseAABAAEAAQAAAAAQcGFzcAAAAAEAAAABAAAAFGJ0cnQADGXUAEh6sAA8RbAAAAAQc3R0cwAAAAAAAAAAAAAAEHN0c2MAAAAAAAAAAAAAABRzdHN6AAAAAAAAAAAAAAAAAAAAEHN0Y28AAAAAAAAAAAAAAb90cmFrAAAAXHRraGQAAAADAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAEBAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAFbbWRpYQAAACBtZGhkAAAAAAAAAAAAAAAAAAC7gAAAAABVxAAAAAAALWhkbHIAAAAAAAAAAHNvdW4AAAAAAAAAAAAAAABTb3VuZEhhbmRsZXIAAAABBm1pbmYAAAAQc21oZAAAAAAAAAAAAAAAJGRpbmYAAAAcZHJlZgAAAAAAAAABAAAADHVybCAAAAABAAAAynN0YmwAAAB+c3RzZAAAAAAAAAABAAAAbm1wNGEAAAAAAAAAAQAAAAAAAAAAAAIAEAAAAAC7gAAAAAAANmVzZHMAAAAAA4CAgCUAAgAEgICAF0AVAAAAAAH0AAAB9AAFgICABRGQVuUABoCAgAECAAAAFGJ0cnQAAAAAAAH0AAAB9AAAAAAQc3R0cwAAAAAAAAAAAAAAEHN0c2MAAAAAAAAAAAAAABRzdHN6AAAAAAAAAAAAAAAAAAAAEHN0Y28AAAAAAAAAAAAAAEhtdmV4AAAAIHRyZXgAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAgdHJleAAAAAAAAAACAAAAAQAAAAAAAAAAAAAAAAAAAGF1ZHRhAAAAWW1ldGEAAAAAAAAAIWhkbHIAAAAAAAAAAG1kaXJhcHBsAAAAAAAAAAAAAAAALGlsc3QAAAAkqXRvbwAAABxkYXRhAAAAAQAAAABMYXZmNjEuNy4xMDA=","duration":394.375,"parts":[{"file":"hd-0.js","start":0,"end":4},{"file":"hd-1.js","start":4,"end":36},{"file":"hd-2.js","start":36,"end":68},{"file":"hd-3.js","start":68,"end":100},{"file":"hd-4.js","start":100,"end":130},{"file":"hd-5.js","start":130,"end":166},{"file":"hd-6.js","start":166,"end":200},{"file":"hd-7.js","start":200,"end":234},{"file":"hd-8.js","start":234,"end":264},{"file":"hd-9.js","start":264,"end":296},{"file":"hd-10.js","start":296,"end":332},{"file":"hd-11.js","start":332,"end":368},{"file":"hd-12.js","start":368,"end":394.375}]},"standard":{"init":"AAAAGGZ0eXBpc282AAACAGlzbzZtcDQxAAAE/m1vb3YAAABsbXZoZAAAAAAAAAAAAAAAAAAAA+gAAAAAAAEAAAEAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAIidHJhawAAAFx0a2hkAAAAAwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAUAAAAC0AAAAAABvm1kaWEAAAAgbWRoZAAAAAAAAAAAAAAAAAAAPAAAAAAAVcQAAAAAAC1oZGxyAAAAAAAAAAB2aWRlAAAAAAAAAAAAAAAAVmlkZW9IYW5kbGVyAAAAAWltaW5mAAAAFHZtaGQAAAABAAAAAAAAAAAAAAAkZGluZgAAABxkcmVmAAAAAAAAAAEAAAAMdXJsIAAAAAEAAAEpc3RibAAAAN1zdHNkAAAAAAAAAAEAAADNYXZjMQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAUAAtAASAAAAEgAAAAAAAAAARhMYXZjNjEuMTkuMTAwIGgyNjRfbnZlbmMAAAAAAAAAABj//wAAAEBhdmNDAWQAKf/hACVnZAAprCylAUAW7AWoCAgKAAAH0AAB1MHAAABIoYAAGMupd5cFAQAEaOuPLP34+AAAAAATY29scm5jbHgAAQABAAEAAAAAEHBhc3AAAAABAAAAAQAAABRidHJ0AAxl1AAkUOAAHBOAAAAAEHN0dHMAAAAAAAAAAAAAABBzdHNjAAAAAAAAAAAAAAAUc3RzegAAAAAAAAAAAAAAAAAAABBzdGNvAAAAAAAAAAAAAAG/dHJhawAAAFx0a2hkAAAAAwAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAABAQAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAABW21kaWEAAAAgbWRoZAAAAAAAAAAAAAAAAAAAu4AAAAAAVcQAAAAAAC1oZGxyAAAAAAAAAABzb3VuAAAAAAAAAAAAAAAAU291bmRIYW5kbGVyAAAAAQZtaW5mAAAAEHNtaGQAAAAAAAAAAAAAACRkaW5mAAAAHGRyZWYAAAAAAAAAAQAAAAx1cmwgAAAAAQAAAMpzdGJsAAAAfnN0c2QAAAAAAAAAAQAAAG5tcDRhAAAAAAAAAAEAAAAAAAAAAAACABAAAAAAu4AAAAAAADZlc2RzAAAAAAOAgIAlAAIABICAgBdAFQAAAAAB9AAAAfQABYCAgAURkFblAAaAgIABAgAAABRidHJ0AAAAAAAB9AAAAfQAAAAAEHN0dHMAAAAAAAAAAAAAABBzdHNjAAAAAAAAAAAAAAAUc3RzegAAAAAAAAAAAAAAAAAAABBzdGNvAAAAAAAAAAAAAABIbXZleAAAACB0cmV4AAAAAAAAAAEAAAABAAAAAAAAAAAAAAAAAAAAIHRyZXgAAAAAAAAAAgAAAAEAAAAAAAAAAAAAAAAAAABhdWR0YQAAAFltZXRhAAAAAAAAACFoZGxyAAAAAAAAAABtZGlyYXBwbAAAAAAAAAAAAAAAACxpbHN0AAAAJKl0b28AAAAcZGF0YQAAAAEAAAAATGF2ZjYxLjcuMTAw","duration":394.067,"parts":[{"file":"standard-0.js","start":0,"end":8},{"file":"standard-1.js","start":8,"end":76},{"file":"standard-2.js","start":76,"end":140},{"file":"standard-3.js","start":140,"end":216},{"file":"standard-4.js","start":216,"end":282},{"file":"standard-5.js","start":282,"end":354},{"file":"standard-6.js","start":354,"end":394.067}]},"second":{"init":"AAAAGGZ0eXBpc282AAACAGlzbzZtcDQxAAAFAG1vb3YAAABsbXZoZAAAAAAAAAAAAAAAAAAAA+gAAAAAAAEAAAEAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAIkdHJhawAAAFx0a2hkAAAAAwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAeAAAAEOAAAAAABwG1kaWEAAAAgbWRoZAAAAAAAAAAAAAAAAAAAMAAAAAAAVcQAAAAAAC1oZGxyAAAAAAAAAAB2aWRlAAAAAAAAAAAAAAAAVmlkZW9IYW5kbGVyAAAAAWttaW5mAAAAFHZtaGQAAAABAAAAAAAAAAAAAAAkZGluZgAAABxkcmVmAAAAAAAAAAEAAAAMdXJsIAAAAAEAAAErc3RibAAAAN9zdHNkAAAAAAAAAAEAAADPYXZjMQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAeABDgASAAAAEgAAAAAAAAAARhMYXZjNjEuMTkuMTAwIGgyNjRfbnZlbmMAAAAAAAAAABj//wAAAEJhdmNDAWQAKf/hACdnZAAprCylAeAIn5cBagICAoAAAfQAAF3AcAAACFqoAAGMupd5cFABAARo648s/fj4AAAAABNjb2xybmNseAABAAEAAQAAAAAQcGFzcAAAAAEAAAABAAAAFGJ0cnQADGXUAELVYAA0pJAAAAAQc3R0cwAAAAAAAAAAAAAAEHN0c2MAAAAAAAAAAAAAABRzdHN6AAAAAAAAAAAAAAAAAAAAEHN0Y28AAAAAAAAAAAAAAb90cmFrAAAAXHRraGQAAAADAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAEBAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAFbbWRpYQAAACBtZGhkAAAAAAAAAAAAAAAAAAC7gAAAAABVxAAAAAAALWhkbHIAAAAAAAAAAHNvdW4AAAAAAAAAAAAAAABTb3VuZEhhbmRsZXIAAAABBm1pbmYAAAAQc21oZAAAAAAAAAAAAAAAJGRpbmYAAAAcZHJlZgAAAAAAAAABAAAADHVybCAAAAABAAAAynN0YmwAAAB+c3RzZAAAAAAAAAABAAAAbm1wNGEAAAAAAAAAAQAAAAAAAAAAAAIAEAAAAAC7gAAAAAAANmVzZHMAAAAAA4CAgCUAAgAEgICAF0AVAAAAAAH0AAAB9AAFgICABRGQVuUABoCAgAECAAAAFGJ0cnQAAAAAAAH0AAAB9AAAAAAQc3R0cwAAAAAAAAAAAAAAEHN0c2MAAAAAAAAAAAAAABRzdHN6AAAAAAAAAAAAAAAAAAAAEHN0Y28AAAAAAAAAAAAAAEhtdmV4AAAAIHRyZXgAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAgdHJleAAAAAAAAAACAAAAAQAAAAAAAAAAAAAAAAAAAGF1ZHRhAAAAWW1ldGEAAAAAAAAAIWhkbHIAAAAAAAAAAG1kaXJhcHBsAAAAAAAAAAAAAAAALGlsc3QAAAAkqXRvbwAAABxkYXRhAAAAAQAAAABMYXZmNjEuNy4xMDA=","duration":287.208333,"parts":[{"file":"second-0.js","start":0,"end":4},{"file":"second-1.js","start":4,"end":42},{"file":"second-2.js","start":42,"end":80},{"file":"second-3.js","start":80,"end":120},{"file":"second-4.js","start":120,"end":160},{"file":"second-5.js","start":160,"end":196},{"file":"second-6.js","start":196,"end":234},{"file":"second-7.js","start":234,"end":274},{"file":"second-8.js","start":274,"end":287.208333}]},"third":{"init":"AAAAGGZ0eXBpc282AAACAGlzbzZtcDQxAAAFAG1vb3YAAABsbXZoZAAAAAAAAAAAAAAAAAAAA+gAAAAAAAEAAAEAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAIkdHJhawAAAFx0a2hkAAAAAwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAQAAAAAeAAAAEOAAAAAABwG1kaWEAAAAgbWRoZAAAAAAAAAAAAAAAAAAAPAAAAAAAVcQAAAAAAC1oZGxyAAAAAAAAAAB2aWRlAAAAAAAAAAAAAAAAVmlkZW9IYW5kbGVyAAAAAWttaW5mAAAAFHZtaGQAAAABAAAAAAAAAAAAAAAkZGluZgAAABxkcmVmAAAAAAAAAAEAAAAMdXJsIAAAAAEAAAErc3RibAAAAN9zdHNkAAAAAAAAAAEAAADPYXZjMQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAeABDgASAAAAEgAAAAAAAAAARhMYXZjNjEuMTkuMTAwIGgyNjRfbnZlbmMAAAAAAAAAABj//wAAAEJhdmNDAWQAKf/hACdnZAAprCylAeAIn5cBagICAoAAAfQAAHUwcAAACFqoAAGMupd5cFABAARo648s/fj4AAAAABNjb2xybmNseAABAAEAAQAAAAAQcGFzcAAAAAEAAAABAAAAFGJ0cnQADGXUAELVYAA0pJAAAAAQc3R0cwAAAAAAAAAAAAAAEHN0c2MAAAAAAAAAAAAAABRzdHN6AAAAAAAAAAAAAAAAAAAAEHN0Y28AAAAAAAAAAAAAAb90cmFrAAAAXHRraGQAAAADAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAEBAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAFbbWRpYQAAACBtZGhkAAAAAAAAAAAAAAAAAAC7gAAAAABVxAAAAAAALWhkbHIAAAAAAAAAAHNvdW4AAAAAAAAAAAAAAABTb3VuZEhhbmRsZXIAAAABBm1pbmYAAAAQc21oZAAAAAAAAAAAAAAAJGRpbmYAAAAcZHJlZgAAAAAAAAABAAAADHVybCAAAAABAAAAynN0YmwAAAB+c3RzZAAAAAAAAAABAAAAbm1wNGEAAAAAAAAAAQAAAAAAAAAAAAIAEAAAAAC7gAAAAAAANmVzZHMAAAAAA4CAgCUAAgAEgICAF0AVAAAAAAH0AAAB9AAFgICABRGQVuUABoCAgAECAAAAFGJ0cnQAAAAAAAH0AAAB9AAAAAAQc3R0cwAAAAAAAAAAAAAAEHN0c2MAAAAAAAAAAAAAABRzdHN6AAAAAAAAAAAAAAAAAAAAEHN0Y28AAAAAAAAAAAAAAEhtdmV4AAAAIHRyZXgAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAgdHJleAAAAAAAAAACAAAAAQAAAAAAAAAAAAAAAAAAAGF1ZHRhAAAAWW1ldGEAAAAAAAAAIWhkbHIAAAAAAAAAAG1kaXJhcHBsAAAAAAAAAAAAAAAALGlsc3QAAAAkqXRvbwAAABxkYXRhAAAAAQAAAABMYXZmNjEuNy4xMDA=","duration":388.4,"parts":[{"file":"third-0.js","start":0,"end":6},{"file":"third-1.js","start":6,"end":42},{"file":"third-2.js","start":42,"end":80},{"file":"third-3.js","start":80,"end":118},{"file":"third-4.js","start":118,"end":156},{"file":"third-5.js","start":156,"end":192},{"file":"third-6.js","start":192,"end":230},{"file":"third-7.js","start":230,"end":268},{"file":"third-8.js","start":268,"end":304},{"file":"third-9.js","start":304,"end":342},{"file":"third-10.js","start":342,"end":380},{"file":"third-11.js","start":380,"end":388.4}]}};
+const filmNames={hd:'第一集 · 高清版',standard:'第一集 · 流畅版',second:'第二集 · 正片',third:'第三集 · 正片'};
+function filmPanel(){
+ const cover=(n,what,badge)=>{
+  const key='wall'+n,film=['hd','second','third'][n-1];
+  return `<button class="filmCover" data-film="${film}" aria-label="播放《长城魂》${what}">${img(key,filmCaptions[key])}
+   <span class="coverMark"><i></i>${badge}</span></button>`;
+ };
+ return `<div class="heading"><h2>个人创作</h2><small>ORIGINAL PROJECT</small><button class="fwd" data-artwork="wall1">全系列海报 ${icons('expand')}</button></div>
+ <div class="filmGrid"><div class="filmMain">${cover(1,'第一集','播放第一集　06:34')}</div>
+ <div class="filmInfo"><div class="filmTitle"><h3>长城魂</h3><span>古装 · AI 短剧</span></div>
+ <p>参与编剧、剪辑、AI 画面生成与 AI 视频生成。</p>
+ <div class="filmLinks"><button data-film="hd">第一集 · 高清版 <small>1080P</small></button><button data-film="standard">流畅版 <small>720P</small></button></div>
+ <div class="filmExtras">
+ <div>${cover(2,'第二集正片','04:47')}<button data-film="second">第二集 · 正片 ${icons('arrow')}</button></div>
+ <div>${cover(3,'第三集正片','06:28')}<button data-film="third">第三集 · 正片 ${icons('arrow')}</button></div>
+ </div></div></div>`;
+}
+let playerCleanup=()=>{};
+function stopFilm(){playerCleanup();playerCleanup=()=>{}}
+function playFilm(id){
+ if(!Object.prototype.hasOwnProperty.call(filmNames,id))return;
+ const last=view.querySelector('video');
+ const firstVersions=['hd','standard'];
+ const resume=modal.open&&last&&firstVersions.includes(id)&&firstVersions.includes(last.dataset.id)&&!last.ended?last.currentTime:0;
+ stopFilm();back=null;
+ const tabs=Object.entries(filmNames).map(([key,name])=>`<button data-film="${key}" aria-pressed="${key===id}">${name}</button>`).join('');
+ const cover=id==='third'?'wall3':id==='second'?'wall2':'wall1';
+ show('screening',`<div class="filmPlayer"><h2>长城魂 <small>${filmNames[id]}</small></h2><video controls playsinline preload="none" poster="${url(cover)}" data-id="${id}" aria-label="长城魂 ${filmNames[id]}"></video>
+ <div class="playStatus" role="status">正在载入影片…</div><div class="versions">${tabs}</div></div>`);
+ const v=view.querySelector('video'),status=view.querySelector('.playStatus');
+ let live=true,objectURL,dispose=()=>{};
+ const attach=source=>{
+  if(objectURL)URL.revokeObjectURL(objectURL);
+  objectURL=URL.createObjectURL(source);
+  v.src=objectURL;
+ };
+ const fail=()=>{if(live)status.innerHTML='影片暂时无法载入。<button data-film="'+id+'">重新加载</button>'};
+ const start=()=>{
+  v.play().catch(err=>{if(live&&err.name==='NotAllowedError')status.textContent='请点播放器中的播放键';else if(err.name!=='AbortError')fail()});
+ };
+ playerCleanup=()=>{
+  live=false;dispose();v.pause();v.removeAttribute('src');v.load();
+  if(objectURL)URL.revokeObjectURL(objectURL);
+ };
+ v.onplaying=()=>{status.textContent=''};
+ v.onwaiting=()=>{if(live)status.textContent='正在缓冲…'};
+ v.oncanplay=()=>{if(live)status.textContent=''};
+ v.onerror=fail;
+ if(resume>0)v.addEventListener('loadedmetadata',()=>{v.currentTime=Math.min(resume,v.duration-.1)},{once:true});
+ if(!filmPlaylist){v.src=id+'.mp4';start();return}
+ const info=filmPlaylist[id];
+ const mime='video/mp4; codecs="avc1.640029, mp4a.40.2"';
+ const MSE=window.MediaSource||window.ManagedMediaSource;
+ let pending=null,buffer=null;
+ const decode=str=>{
+  const raw=atob(str),bytes=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+  return bytes;
+ };
+ // Local file URLs can load the same parts without a web server.
+ const readPart=part=>new Promise((resolve,reject)=>{
+  const script=document.createElement('script');pending=script;
+  const done=()=>{script.remove();pending=null};
+  script.deliver=encoded=>{done();if(live)resolve(decode(encoded))};
+  script.onerror=()=>{done();reject(new Error('Cannot load film segment'))};
+  script.src=part.file;document.head.append(script);
+ });
+ const release=()=>{if(pending){pending.deliver=null;pending.remove()}};
+ // Older browsers without Media Source Extensions can load the joined movie.
+ async function asFile(){
+  const parts=[decode(info.init)];
+  for(const part of info.parts){
+   if(!live)return;
+   parts.push(new Blob([await readPart(part)]));
+  }
+  if(live){attach(new Blob(parts,{type:'video/mp4'}));start()}
+ }
+ dispose=release;
+ if(!MSE?.isTypeSupported(mime)){asFile().catch(fail);return}
+ const ms=new MSE();
+ if(MSE===window.ManagedMediaSource)v.disableRemotePlayback=true;
+ const inBuffer=t=>{
+  const ranges=buffer.buffered;
+  for(let i=0;i<ranges.length;i++)if(ranges.start(i)<=t+.09&&ranges.end(i)>t)return true;
+  return false;
+ };
+ let busy=false,failed=false,ready=false;
+ const pump=async()=>{
+  if(!live||!ready||busy||failed||ms.readyState!=='open'||buffer.updating)return;
+  const t=v.currentTime;
+  const i=Math.max(0,info.parts.findIndex(p=>p.end>t));
+  const current=info.parts[i];
+  if(!current||t>=info.duration-.05)return;
+  try{
+   const ranges=buffer.buffered;
+   if(ranges.length&&t-ranges.start(0)>68){buffer.remove(0,Math.floor((t-35)/2)*2);return}
+   if(ranges.length&&ranges.end(ranges.length-1)>t+150){buffer.remove(t+95,info.duration+.5);return}
+   let target=current;
+   if(inBuffer(Math.max(current.start+.12,Math.min(t,current.end-.25)))){
+    if(current.end-t>10||!info.parts[i+1]||inBuffer(info.parts[i+1].start+.2)){
+     if(i===info.parts.length-1&&inBuffer(info.duration-.35))ms.endOfStream();
+     return;
+    }
+    target=info.parts[i+1];
+   }
+   busy=true;
+   const chunk=await readPart(target);
+   if(live&&ms.readyState==='open')buffer.appendBuffer(chunk);
+  }catch(err){failed=true;fail()}
+  finally{busy=false}
+ };
+ ms.addEventListener('sourceopen',()=>{
+  if(!live||buffer)return;
+  try{
+   buffer=ms.addSourceBuffer(mime);ms.duration=info.duration;
+   buffer.addEventListener('updateend',pump);buffer.addEventListener('error',fail);
+   buffer.appendBuffer(decode(info.init));ready=true;
+  }catch{asFile().catch(fail)}
+ },{once:true});
+ const seek=()=>{
+  if(ms.readyState==='ended'&&buffer&&!buffer.updating&&v.currentTime<info.duration-1){
+   try{buffer.timestampOffset=0}catch{}
+  }
+  pump();
+ };
+ v.addEventListener('timeupdate',pump);v.addEventListener('seeking',seek);
+ const poll=setInterval(pump,750);
+ dispose=()=>{clearInterval(poll);release();v.removeEventListener('timeupdate',pump);v.removeEventListener('seeking',seek)};
+ attach(ms);start();
+}
+
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const icons=k=>'<svg aria-hidden="true"><use href="#'+k+'"/></svg>';
 
-const files={"cv":"resume.pdf","book":"portfolio.pdf","f120":"f120.webp","f122":"f122.webp","f118":"f118.webp","a4":"a4.webp","a18":"a18.webp","d18":"d18.webp","r4_0":"r4_0.webp","a8":"a8.webp","d15":"d15.webp","class":"class.webp","meet":"meet.webp","screen":"screen.webp","front":"front.webp","share":"share.webp","f9":"f9.webp","f10":"f10.webp","f12":"f12.webp","f13":"f13.webp","d54":"d54.webp","d39":"d39.webp","d57":"d57.webp","d44":"d44.webp","f133":"f133.webp","e3_1":"e3_1.webp","r4_2":"r4_2.webp","d4":"d4.webp","f40":"f40.webp","f112":"f112.webp","f117":"f117.webp","r4_10":"r4_10.webp","r4_7":"r4_7.webp","r4_1":"r4_1.webp","a1":"a1.webp","a3":"a3.webp","a5":"a5.webp","p3_4":"p3_4.webp","d55":"d55.webp","r6_0":"r6_0.webp","e3_0":"e3_0.webp","d33":"d33.webp","d25":"d25.webp","m28_2":"m28_2.webp","r1_0":"r1_0.webp","lawn":"lawn.webp","d43":"d43.webp","garden":"garden.webp","snow":"snow.webp","camp":"camp.webp","r5_0":"r5_0.webp","kart":"kart.webp","hotpot":"hotpot.webp","r8_8":"r8_8.webp","bbq":"bbq.webp","d58":"d58.webp","r8_9":"r8_9.webp","p9_0":"p9_0.webp","r8_4":"r8_4.webp","f42":"f42.webp","r5_1":"r5_1.webp","r7_3":"r7_3.webp","r4_6":"r4_6.webp","d32":"d32.webp","d31":"d31.webp","r6_6":"r6_6.webp","r7_1":"r7_1.webp","d46":"d46.webp","p5_4":"p5_4.webp"},posterGroups={"m31_2":"posters-1.js","m31_3":"posters-1.js","f41":"posters-1.js","f43":"posters-1.js","f45":"posters-1.js","f11":"posters-1.js","f14":"posters-1.js","f15":"posters-1.js","f16":"posters-1.js","f17":"posters-1.js","f18":"posters-1.js","f19":"posters-1.js","f20":"posters-1.js","f21":"posters-1.js","f22":"posters-1.js","f23":"posters-1.js","a0":"posters-1.js","a2":"posters-1.js","a6":"posters-1.js","a17":"posters-2.js","a15":"posters-2.js","a9":"posters-2.js","a7":"posters-2.js","a10":"posters-2.js","a13":"posters-2.js","a16":"posters-2.js","a14":"posters-2.js","a11":"posters-2.js","a12":"posters-2.js","r5_2":"posters-2.js","d9":"posters-2.js","d24":"posters-2.js","d20":"posters-2.js","d1":"posters-2.js","d21":"posters-2.js","d10":"posters-2.js","d22":"posters-3.js","d2":"posters-3.js","d5":"posters-3.js","d8":"posters-3.js","d3":"posters-3.js","d36":"posters-3.js","d6":"posters-3.js","d38":"posters-3.js","d19":"posters-3.js","d26":"posters-3.js","d7":"posters-3.js","d37":"posters-3.js","d41":"posters-3.js","d34":"posters-3.js","d35":"posters-3.js","d42":"posters-3.js","d16":"posters-3.js","d40":"posters-4.js","d27":"posters-4.js","d0":"posters-4.js","d45":"posters-4.js","d12":"posters-4.js","d61":"posters-4.js","d48":"posters-4.js","d51":"posters-4.js","d53":"posters-4.js","d59":"posters-4.js","d49":"posters-4.js","d56":"posters-4.js","d17":"posters-4.js","d60":"posters-4.js","d50":"posters-4.js","d14":"posters-4.js","d62":"posters-4.js","d52":"posters-5.js","d28":"posters-5.js","d47":"posters-5.js","d30":"posters-5.js","m28_1":"posters-5.js","m28_3":"posters-5.js","m28_4":"posters-5.js","m28_5":"posters-5.js","d23":"posters-5.js","d11":"posters-5.js","d13":"posters-5.js","r6_1":"posters-5.js","p4_5":"posters-5.js","d29":"posters-5.js","r4_8":"posters-5.js","p6_0":"posters-5.js","p4_1":"posters-5.js","r4_4":"posters-5.js","r4_5":"posters-6.js","p6_5":"posters-6.js","p5_3":"posters-6.js","r4_11":"posters-6.js","p4_2":"posters-6.js","r4_3":"posters-6.js","r4_9":"posters-6.js","p3_1":"posters-6.js","p3_8":"posters-6.js","p4_0":"posters-6.js","p4_3":"posters-6.js","p5_1":"posters-6.js","p5_5":"posters-6.js","p5_6":"posters-6.js","p6_2":"posters-6.js","p6_3":"posters-6.js","p6_4":"posters-6.js","f85":"posters-7.js","r6_2":"posters-7.js","r6_3":"posters-7.js","r6_4":"posters-7.js","r6_5":"posters-7.js","r7_0":"posters-7.js","r7_5":"posters-7.js","r7_6":"posters-7.js","r8_0":"posters-7.js","r8_1":"posters-7.js","r8_2":"posters-7.js","r8_3":"posters-7.js","r8_5":"posters-7.js","r8_6":"posters-7.js","r8_7":"posters-7.js"},loading=new Set();
+const files={"cv":"resume.pdf","book":"portfolio.pdf","wall1":"wall1.webp","wall2":"wall2.webp","wall3":"wall3.webp","f120":"f120.webp","f122":"f122.webp","f118":"f118.webp","a4":"a4.webp","a18":"a18.webp","d18":"d18.webp","r4_0":"r4_0.webp","a8":"a8.webp","d15":"d15.webp","class":"class.webp","meet":"meet.webp","screen":"screen.webp","front":"front.webp","share":"share.webp","f9":"f9.webp","f10":"f10.webp","f12":"f12.webp","f13":"f13.webp","d54":"d54.webp","d39":"d39.webp","d57":"d57.webp","d44":"d44.webp","f133":"f133.webp","e3_1":"e3_1.webp","r4_2":"r4_2.webp","d4":"d4.webp","f40":"f40.webp","f112":"f112.webp","f117":"f117.webp","r4_10":"r4_10.webp","r4_7":"r4_7.webp","r4_1":"r4_1.webp","a1":"a1.webp","a3":"a3.webp","a5":"a5.webp","p3_4":"p3_4.webp"},posterGroups={"r1_0":"posters-1.js","p9_0":"posters-1.js","e3_0":"posters-1.js","lawn":"posters-1.js","garden":"posters-1.js","camp":"posters-1.js","snow":"posters-1.js","hotpot":"posters-1.js","bbq":"posters-2.js","kart":"posters-2.js","m31_2":"posters-2.js","m31_3":"posters-2.js","r5_0":"posters-2.js","f41":"posters-2.js","f42":"posters-2.js","f43":"posters-2.js","f45":"posters-2.js","f11":"posters-2.js","f14":"posters-2.js","f15":"posters-2.js","f16":"posters-2.js","f17":"posters-2.js","f18":"posters-2.js","f19":"posters-2.js","f20":"posters-2.js","f21":"posters-2.js","f22":"posters-2.js","f23":"posters-2.js","a0":"posters-3.js","a2":"posters-3.js","a6":"posters-3.js","a17":"posters-3.js","a15":"posters-3.js","a9":"posters-3.js","a7":"posters-3.js","a10":"posters-3.js","a13":"posters-3.js","a16":"posters-3.js","a14":"posters-3.js","a11":"posters-3.js","a12":"posters-3.js","r5_1":"posters-3.js","r5_2":"posters-3.js","d9":"posters-3.js","d24":"posters-3.js","d20":"posters-3.js","d1":"posters-3.js","d21":"posters-3.js","d10":"posters-3.js","d33":"posters-3.js","d22":"posters-3.js","d2":"posters-3.js","d5":"posters-3.js","d8":"posters-4.js","d3":"posters-4.js","d36":"posters-4.js","d6":"posters-4.js","d25":"posters-4.js","d38":"posters-4.js","d19":"posters-4.js","d26":"posters-4.js","d7":"posters-4.js","d37":"posters-4.js","d41":"posters-4.js","d43":"posters-4.js","d34":"posters-4.js","d35":"posters-4.js","d42":"posters-4.js","d16":"posters-4.js","d40":"posters-4.js","d27":"posters-4.js","d0":"posters-5.js","d45":"posters-5.js","d12":"posters-5.js","d61":"posters-5.js","d46":"posters-5.js","d58":"posters-5.js","d48":"posters-5.js","d51":"posters-5.js","d53":"posters-5.js","d59":"posters-5.js","d49":"posters-5.js","d56":"posters-5.js","d17":"posters-5.js","d55":"posters-5.js","d60":"posters-5.js","d50":"posters-5.js","d14":"posters-5.js","d62":"posters-5.js","d52":"posters-5.js","d28":"posters-5.js","d47":"posters-5.js","d30":"posters-5.js","m28_1":"posters-5.js","m28_2":"posters-6.js","m28_3":"posters-6.js","m28_4":"posters-6.js","m28_5":"posters-6.js","d23":"posters-6.js","d32":"posters-6.js","d31":"posters-6.js","d11":"posters-6.js","d13":"posters-6.js","r6_1":"posters-6.js","p4_5":"posters-6.js","r4_6":"posters-6.js","d29":"posters-6.js","r4_8":"posters-6.js","p6_0":"posters-6.js","p4_1":"posters-6.js","r4_4":"posters-6.js","r4_5":"posters-6.js","p6_5":"posters-6.js","p5_3":"posters-6.js","r4_11":"posters-6.js","p4_2":"posters-6.js","r4_3":"posters-6.js","r4_9":"posters-6.js","p3_1":"posters-7.js","p3_8":"posters-7.js","p4_0":"posters-7.js","p4_3":"posters-7.js","p5_1":"posters-7.js","p5_4":"posters-7.js","p5_5":"posters-7.js","p5_6":"posters-7.js","p6_2":"posters-7.js","p6_3":"posters-7.js","p6_4":"posters-7.js","r6_0":"posters-7.js","f85":"posters-7.js","r6_2":"posters-7.js","r6_3":"posters-7.js","r6_4":"posters-7.js","r6_5":"posters-7.js","r6_6":"posters-7.js","r7_0":"posters-7.js","r7_1":"posters-8.js","r7_3":"posters-8.js","r7_5":"posters-8.js","r7_6":"posters-8.js","r8_0":"posters-8.js","r8_1":"posters-8.js","r8_2":"posters-8.js","r8_3":"posters-8.js","r8_4":"posters-8.js","r8_5":"posters-8.js","r8_6":"posters-8.js","r8_7":"posters-8.js","r8_8":"posters-8.js","r8_9":"posters-8.js"},loading=new Set();
 const emptyPoster='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==#';
 function receivePosters(data){
   for(const [key,base64] of Object.entries(data)){
@@ -39,8 +173,8 @@ const experiences=[
 ['近期','执导海外 AI 短剧，统筹三地制作','担任 16 部短剧导演，题材涵盖奇幻、情感、悬疑和动画。围读时梳理每场戏的冲突，参与 AI 资产搭建和镜头生成，按表演和节奏审核成片。另参与制作《Too Late to Love You Right》，该剧上线后登上 NetShort 首页。','director',['a4','a18','a8'],'导演作品'],
 ['2025','组建成渝团队，推进实拍与 AI 制作','4 月开始带组，年末团队 34 人，重庆、成都各 17 人。4–12 月承接 65 部短剧，承接量和爆款投放消耗均居公司第一。5 月获麦芽 AI 作品比赛第一名，组织 40 名成员参与 6 部纯 AI 短剧，带队完成实拍结合 AI 的《我家小妹是车神》和《狼人》，后者在红果上线。','2025',['d15','d4','d18'],'年度作品'],
 ['2024','实拍短剧剪辑与团队协作','参与男频、女频短剧剪辑，和团队用达芬奇协作完成《我是妈妈》。该剧于 6 月 1 日登上 WeTrue 短剧热度日榜第一。','2024',['r4_0','r4_10','r4_7'],'实拍剪辑'],
-['2023','小程序短剧投放消耗公司第一','我主剪开篇和付费节点，参与剪辑的 8 部短剧投放消耗各超千万。《对不起我爱你》《特工千金归来》投放消耗分别为 4,823.56 万、4,254.57 万。开始带教新人独立剪辑剧情账号和付费节点，获麦芽年度优秀员工。','2023',['r4_2','r4_1','e3_1'],'早期作品'],
-['2022','9 月加入麦芽传媒','从剧情短视频和小程序短剧剪辑起步，参与抖音、快手、小红书的剧情、广告、美妆和 Vlog 制作。先后参与 11 个 IP 账号的剪辑与制作，其中 2 个从零起步，粉丝数均突破 100 万。','short',[],'短视频作品']];
+['2023','个人短剧投放消耗全公司第一','我负责小程序短剧剪辑，主剪开篇和付费节点，参与剪辑的 8 部短剧投放消耗各超千万。《对不起我爱你》《特工千金归来》投放消耗分别为 4,823.56 万、4,254.57 万。开始带教新人独立剪辑剧情账号和付费节点，获麦芽年度优秀员工。','2023',['r4_2','r4_1','e3_1'],'早期作品'],
+['2022','9 月加入麦芽传媒','从剧情短视频和小程序短剧剪辑起步，参与抖音、快手、小红书的剧情、广告、美妆和 Vlog 制作。先后参与 11 个 IP 账号的剪辑与制作，其中 2 个从零做到百万粉丝，2 个为千万粉丝级账号。','short',[],'短视频作品']];
 const previous=[['2020.06 — 2022.06','重庆北美观照影视文化传媒有限公司','剪辑师','担任后期项目负责人及后期导演，从脚本策划、前期拍摄跟到包装、特效与成片交付。制作企业宣传片、微电影和纪录片，负责新人培训，获公司优秀员工。'],['2019.04 — 2020.05','微医汇（重庆）科技有限公司','动画设计师','带队录制医学精品课程，负责多机位拍摄和后期。协调市场部与授课老师，参与学术会议直播，在多地提供技术支持。制作 App 开机 MG 动画，获公司最佳员工奖。']];
 const lifeAlbum={
  lawn:'草坪合影',snow:'雪山团建',bbq:'户外烧烤',r7_3:'团队拓展',r7_6:'围桌交流',
@@ -60,7 +194,7 @@ const cases=[
 ['d4','05　 /　 VFX','狂蟒系列特效制作','团队承接 4 部国内外狂蟒题材短剧，协同剪辑和特效团队处理大量 CG 镜头。','d4','查看系列项目','50% 7%'],
 ['f40','06　 /　 AI PRODUCTION','海外 AI 制作','参与制作的《Too Late to Love You Right》于 2026 年 5 月在海外上线，并登上 NetShort 首页。','f40','海报与上线记录','50% 12%']];
 const highlights=[['a4','a18','d18','r4_0','a8','d15'],['a4','a1','a3','a5','a18','a8'],['d18','r4_0','f12','r4_2','d15','p3_4']];
-const categories={all:'全部',director:'导演作品',edit:'剪辑项目',ai:'AI 短剧',mix:'实拍 × AI',live:'实拍短剧',short:'IP 短视频',early:'早期影视'};
+const categories={all:'全部',personal:'个人创作',director:'导演作品',edit:'剪辑项目',ai:'AI 短剧',mix:'实拍 × AI',live:'实拍短剧',short:'IP 短视频',early:'早期影视'};
 const groups=[
 ['director','近期导演作品','杨松霖执导',directorOrder.map(get)],
 ['ai','AI 短剧 · 参与制作','国内与海外制作团队',db.filter(x=>x.type==='AI 短剧'&&x.work!==director)],
@@ -72,7 +206,7 @@ const groups=[
 ['23','2023 · 小程序短剧','剪辑作品与榜单',db.filter(x=>x.date==='2023'&&x.type==='实拍短剧')],
 ['rest','实拍作品选集','后期制作',db.filter(x=>x.date==='实拍选集')],
 ['short','剧情短视频','IP 剧情剪辑',[get('e3_1')]]];
-const coverGroups={director:['director'],edit:['26','mix','25','24','23','rest'],ai:['director','ai'],live:['25','24','23','rest','over'],mix:['mix'],short:['short'],early:[]};
+const coverGroups={personal:[],director:['director'],edit:['26','mix','25','24','23','rest'],ai:['director','ai'],live:['25','24','23','rest','over'],mix:['mix'],short:['short'],early:[]};
 const modal=$('dialog'),view=$('#view'),head=$('header'),input=$('input'),year=$('select');
 let slide=0,spot=0,cat='all',sample=0,activeSet=[],current,frame=0,back=null,shown={},pageName;
 function card(p,i,home=false){
@@ -111,6 +245,8 @@ function spotCase(i,direction=i-spot){
  if(direction)enter($('#spotlight'),Math.sign(direction)*18,0);
 }
 function renderHome(){
+ $('#personal').innerHTML=filmPanel();
+ $('#filmShelf').innerHTML=filmPanel();
  photos(0);pick(0);
  $('#latest').innerHTML=['f9','f10','f12','f13'].map(k=>'<button data-id="'+k+'" aria-label="'+get(k).title+'">'+img(k)+'</button>').join('');
  $('#november').innerHTML=['d54','d39','d57','d44'].map(k=>'<button data-id="'+k+'" aria-label="'+get(k).title+'">'+img(k)+'</button>').join('');
@@ -130,9 +266,9 @@ function renderFocus(q,y){
  if(q||y)return;
  const intros={
  director:['导演 · 杨松霖','近期执导 16 部短剧。围读时确认每场戏的冲突与情绪变化，再根据人物表演、视线和动作，决定生成镜头的取舍。'],
- edit:['累计 50+ 部爆款短剧','这些作品涵盖我参与剪辑和带队制作的项目，单部投放消耗均超过 500 万。其中《对不起我爱你》投放消耗达 4,823.56 万，《我是妈妈》达 3,907.7 万。'],
+ edit:['累计 50+ 部爆款短剧','2023 年，我的短剧投放消耗排名全公司第一。个人参与剪辑和带队制作的爆款短剧，单部最低投放消耗 500 万。其中《对不起我爱你》投放消耗达 4,823.56 万，《我是妈妈》达 3,907.7 万。'],
  mix:['实拍与 AI 镜头衔接','《我家小妹是车神》由真人出演，赛车镜头使用 AI 制作。另带队完成《狼人》的实拍与 AI 融合，成片在红果上线。'],
- short:['参与 11 个 IP 账号的剪辑与制作','其中 2 个账号从 0 做到 100 万粉丝，我全程参与内容制作与发布。2023 年参与剪辑 5 条剧情爆款，《来自未来》获剧情作品质量第一。'],
+ short:['参与 11 个 IP 账号的剪辑与制作','其中 2 个账号从零做到 100 万粉丝，我全程参与内容制作与发布。参与制作的账号中有 2 个达到千万粉丝级。2023 年参与剪辑 5 条剧情爆款，《来自未来》获剧情作品质量第一。'],
  ai:['AI 导演与制作','近期执导海外 AI 短剧。2025 年组织 40 人参与 6 部纯 AI 短剧，2026 年中团队已有 70 人参与过 AI 生成。']
  };
  const item=intros[cat];if(!item)return;
@@ -162,6 +298,8 @@ function library(){
    $('#shelf .cards').innerHTML=highlights[isEdit?2:0].map((k,i)=>card(get(k),i,true)).join('');
  }
  renderFocus(q,y);
+ const original=!y&&(['personal','all'].includes(cat)||cat==='ai'&&q)&&(!q||clean('长城魂 杨松霖 个人创作 AI 短剧 编剧 剪辑 第一集 第二集 第三集 正片 海报 changchenghun').includes(q));
+ $('#filmShelf').hidden=!original;
  const fits=date=>!y||(y==='other'?!date.startsWith('20'):date.startsWith(y));
  $('#sort').innerHTML=Object.entries(categories).map(([k,t])=>`<button class="${k===cat?'chosen':''}" aria-pressed="${cat===k}" data-cat="${k}">${t}</button>`).join('');
  let text='',moreText='';activeSet=[];
@@ -186,7 +324,7 @@ function library(){
  if(matches.length)moreText+=`<details ${q||cat==='early'?'open':''}><summary><span>2019–22</span>早期影视与动画　${matches.length} 项${icons('plus')}</summary>${matches.map(([d,n,t])=>`<div class="earlyrow"><time>${d}</time><b>${n}</b><span>${t}${n.includes('微医汇')?' <a href="https://video.weibo.com/show?fid=1034:4502436392402975" target="_blank" rel="noopener noreferrer">查看视频 ↗</a>':''}</span></div>`).join('')}</details>`;
  }
  if(cat==='short'&&(q||y)&&(!y||y==='2023')&&(!q||clean(get('e3_1').aliases).includes(q)))moreText+='<h3>账号内容与剪辑</h3><p>参与夏东东、十三、xiaoxiao 的内容制作与发布，也为陈七七、丁公子、慕容壮壮、陆瑶、瑞雪、立夏、林动动和洋珂剪辑视频。</p>';
- $('#library').innerHTML=text||(!moreText&&$('#focus').hidden?'<p class="empty">没有符合条件的作品 <button data-cat="all">重置筛选</button></p>':'');
+ $('#library').innerHTML=text||(!original&&!moreText&&$('#focus').hidden?'<p class="empty">没有符合条件的作品 <button data-cat="all">重置筛选</button></p>':'');
  filteredSet=activeSet;
  $('.otherList').innerHTML=moreText;
 }
@@ -210,7 +348,7 @@ function route(){
  if(modal.open)modal.close();
  let [id,kind]=(location.hash.slice(1)||landing).split('/');
  if(kind==='hits')kind='edit'; // Old links to the team selection still open the combined filter.
- if(!['home','works','team','culture','behind','career','strengths'].includes(id))id=landing;
+ if(!['home','works','team','culture','behind','career','strengths','personal'].includes(id))id=landing;
  let last=pageName;pageName=id==='works'?'works':'home';
  $('#home').hidden=pageName!=='home';$('#works').hidden=pageName!=='works';
  document.title='杨松霖 · '+(pageName==='works'?'导演与剪辑作品集':'海外 AI 短剧导演与剪辑制作管理');
@@ -218,7 +356,7 @@ function route(){
  spotCase(scene(kind));
  const byYear=/^202[3-6]$/.test(kind);
  year.value=byYear?kind:'';input.value='';changeFilter(categories[kind]?kind:'all',false);
- jump(byYear||['short','early','director','edit'].includes(kind)?$('#archive'):$('#works'));
+ jump(byYear||['short','early','director','edit','personal'].includes(kind)?$('#archive'):$('#works'));
  }else jump($('#'+id),last===pageName);
  menu(false);nav();
 }
@@ -255,7 +393,7 @@ function openPhoto(k,zoom=false,selection=null){
 }
 function picture(){
  let k=gallery[photoIndex];
- show('gallery',`<figure class="photo">${img(k,album[k]||'项目展示')}<figcaption>${gallery.length>1?controls('张',back?'返回项目 ↑':album[k]+(gallery===lifeKeys?'<small class="lifeNumber">'+(photoIndex+1)+' / '+gallery.length+'</small>':'')):'<button class="btn more" data-close style="margin:15px auto">返回项目</button>'}</figcaption></figure>`);
+ show('gallery',`<figure class="photo">${img(k,filmCaptions[k]||album[k]||'项目展示')}<figcaption>${gallery.length>1?controls('张',back?'返回项目 ↑':(filmCaptions[k]||album[k])+(gallery===lifeKeys?'<small class="lifeNumber">'+(photoIndex+1)+' / '+gallery.length+'</small>':'')):'<button class="btn more" data-close style="margin:15px auto">返回项目</button>'}</figcaption></figure>`);
  if(back&&gallery.length>1)view.querySelector('.counter span').innerHTML='<button data-close>返回项目 ↑</button>';
 }
 function close(){if(back){back=null;detail()}else modal.close()}
@@ -288,6 +426,8 @@ document.addEventListener('click',e=>{
  }
  const b=e.target.closest('button');if(!b)return;
  let d=b.dataset;
+ if('film'in d)playFilm(d.film);
+ if('artwork'in d)openPhoto(d.artwork,false,['wall1','wall2','wall3']);
  if('slide'in d)photos(+d.slide);
  if('spot'in d)spotCase(spot+Number(d.spot));
  if('contact'in d)contact();
@@ -306,7 +446,7 @@ document.addEventListener('click',e=>{
  if('zoom'in d)openPhoto(get(current).photos[frame],true)
 });
 modal.oncancel=e=>{e.preventDefault();close()};
-modal.onclose=()=>{back=null;if(pageName==='works')activeSet=filteredSet};
+modal.onclose=()=>{if(!modal.open)stopFilm();back=null;if(pageName==='works')activeSet=filteredSet};
 document.addEventListener('keydown',e=>{
  if(modal.open&&['ArrowLeft','ArrowRight'].includes(e.key))step(e.key==='ArrowLeft'?-1:1);
  if(e.key==='Escape')menu(false);
@@ -430,7 +570,7 @@ motionPreference.addEventListener?.('change',()=>{
 setupSlides('.hero',slides,photos,i=>photos(i-slide));
 setupSlides('.show',cases,n=>spotCase(spot+n),i=>spotCase(i));
 updateReplay();
-swipe(view,n=>{if(modal.dataset.mode!=='contact')step(n)});
+swipe(view,n=>{if(!['contact','screening'].includes(modal.dataset.mode))step(n)});
 renderHome();route();
 if('IntersectionObserver' in window){
  const seen=new IntersectionObserver(entries=>{
